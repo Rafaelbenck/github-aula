@@ -91,3 +91,100 @@
 
       .depoimento {
         background: #fff;
+        border-left: 6px solid #6f4e37;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      footer {
+        background: #2d241f;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+      }
+
+      .mensagem {
+        margin-top: 16px;
+        font-weight: bold;
+        color: #4b2e2b;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2>Café da Vila</h2>
+      <nav>
+        <a href="#menu">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>O melhor café da sua vizinhança</h1>
+      <p>
+        Um projeto simples para aprender Git, GitHub, commits, branches e
+        versionamento na prática.
+      </p>
+      <button class="btn" onclick="mostrarMensagem()">Ver novidade</button>
+      <p class="mensagem" id="mensagem"></p>
+    </section>
+
+    <section class="section" id="menu">
+      <h2>Cardápio</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Espresso</h3>
+          <p>Café intenso e encorpado.</p>
+          <strong>R$ 7,00</strong>
+        </div>
+        <div class="card">
+          <h3>Cappuccino</h3>
+          <p>Combinação perfeita de café, leite e espuma.</p>
+          <strong>R$ 12,00</strong>
+        </div>
+        <div class="card">
+          <h3>Pão de Queijo</h3>
+          <p>Quentinho, crocante por fora e macio por dentro.</p>
+          <strong>R$ 9,00</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <h2>Sobre nós</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Depoimento</h2>
+      <div class="depoimento">
+        <p>
+          “Aprendi Git muito mais rápido quando comecei a praticar em um projeto
+          simples e visual como este.”
+        </p>
+        <strong>— Cliente satisfeita</strong>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <h2>Contato</h2>
+      <p>Email: contato@cafedavila.com</p>
+      <p>Instagram: @cafedavila</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Café da Vila - Projeto exemplo para aula de Git e GitHub</p>
+    </footer>
+
+    <script>
+      function mostrarMensagem() {
+        document.getElementById("mensagem").textContent =
+          "Promoção da semana: cappuccino com 10% de desconto!";
+      }
+    </script>
+  </body>
+</html>
